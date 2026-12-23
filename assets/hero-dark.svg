@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<rect width="900" height="280" rx="14" fill="#0d1117"/>
+<rect x="12" y="12" width="876" height="256" rx="10" fill="#010409" stroke="#30363d"/>
+<circle cx="36" cy="34" r="6" fill="#ff5f56"/><circle cx="56" cy="34" r="6" fill="#ffbd2e"/><circle cx="76" cy="34" r="6" fill="#27c93f"/>
+<text x="450" y="38" text-anchor="middle" font-size="12" fill="#8b949e">sahil@github: ~/profile</text>
+<text x="40" y="80" font-size="15" fill="#39d353">$ flutter run --release</text>
+<text x="40" y="128" font-size="38" font-weight="700" fill="#54c5f8">Sahil Bishnoi</text>
+<text x="40" y="156" font-size="15" fill="#c9d1d9">Flutter apps // ASP.NET Core backends // ECE @ BIT Mesra</text>
+<text x="40" y="200" font-size="15" fill="#58a6ff">$ git log -1 --oneline</text>
+<text x="40" y="226" font-size="15" fill="#c9d1d9">feat: mobile developer intern at Brevity Technologies</text>
+<text x="40" y="250" font-size="15" fill="#39d353">StudyMate is live on the Play Store.</text>
+<rect x="344" y="237" width="9" height="16" fill="#39d353"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
